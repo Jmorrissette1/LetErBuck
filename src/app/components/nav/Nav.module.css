@@ -1,150 +1,154 @@
 .weatherStrip {
-  display: block;
-  align-content: center;
+	display: block;
+	align-content: center;
+}
+
+.giftcards {
+	margin-right: 1rem;
 }
 .navBar {
-  margin-top: 5rem;
-  margin-bottom: 5rem;
-  background-image: url(/Nav-Menu.svg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  padding: 1rem;
-  top: 0;
-  width: 1205px;
-  height: 120px;
-  z-index: 10;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-evenly;
-  padding: 20px;
+	margin-top: 5rem;
+	margin-bottom: 5rem;
+	background-image: url(/Nav-Menu.svg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: 1rem;
+	top: 0;
+	width: 1205px;
+	height: 120px;
+	z-index: 10;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-evenly;
+	padding: 20px;
 }
 
 .navList {
-  color: #fff;
-  display: flex;
-  justify-content: space-around;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+	color: #fff;
+	display: flex;
+	justify-content: space-around;
+	list-style: none;
+	margin: 0;
+	padding: 0;
 }
 
 .navItem {
-  font-family: var(--arvo-font);
-  color: white;
-  text-decoration: none;
-  font-size: 1.2rem;
-  position: relative;
+	font-family: var(--arvo-font);
+	color: white;
+	text-decoration: none;
+	font-size: 1.2rem;
+	position: relative;
 }
 
 .navItem a {
-  color: white;
-  text-decoration: none;
+	color: white;
+	text-decoration: none;
 }
 
 .navItem:hover {
-  color: #f8c24c;
+	color: #f8c24c;
 }
 
 .navLogo {
-  position: relative;
-  z-index: 20;
-  overflow: visible;
+	position: relative;
+	z-index: 20;
+	overflow: visible;
 }
 
 .navLink:hover {
-  text-decoration: underline;
+	text-decoration: underline;
 }
 
 .navItem {
-  font-size: 16px;
-  color: #fff;
-  text-transform: uppercase;
-  margin: 6rem 4rem;
-  padding: 5px;
+	font-size: 16px;
+	color: #fff;
+	text-transform: uppercase;
+	margin: 6rem 4rem;
+	padding: 5px;
 }
 
 .dropdownMenu {
-  display: none;
-  position: absolute;
-  width: 170px;
-  height: 250px;
-  top: 100%;
-  left: 0;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  z-index: 1000;
-  background-image: url(/menu-flag.svg);
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
+	display: none;
+	position: absolute;
+	width: 170px;
+	height: 250px;
+	top: 100%;
+	left: 0;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	z-index: 1000;
+	background-image: url(/menu-flag.svg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
 }
 
 .dropdown:hover .dropdownMenu {
-  display: block;
+	display: block;
 }
 .dropdownItem {
-  font-size: 14px;
+	font-size: 14px;
 }
 
 .dropdownItem a {
-  color: #f8c24c;
-  text-decoration: none;
-  display: block;
-  padding: 0.5rem 1rem;
+	color: #f8c24c;
+	text-decoration: none;
+	display: block;
+	padding: 0.5rem 1rem;
 }
 
 .dropdownItem a:hover {
-  color: #fff;
-  text-decoration: underline;
+	color: #fff;
+	text-decoration: underline;
 }
 
 .mobileNav {
-  display: none;
+	display: none;
 }
 
 .hambugerMenu {
-  display: none;
+	display: none;
 }
 
 .manageSubscription {
-  position: relative;
-  font-size: 18px;
-  color: #fff;
-  padding-bottom: 20px;
-  z-index: 100;
+	position: relative;
+	font-size: 18px;
+	color: #fff;
+	padding-bottom: 20px;
+	z-index: 100;
 }
 
 @media (max-width: 768px) {
-  .navBar {
-    display: none;
-    background-image: none;
-  }
-  .nav {
-    margin-top: 1.2rem;
-    display: flex;
-    background-color: #301c11;
-    border-bottom: 8px solid #fec325;
-  }
-  .mobileNav {
-    display: block;
-  }
-  .mobileNav.open {
-    display: block;
-  }
+	.navBar {
+		display: none;
+		background-image: none;
+	}
+	.nav {
+		margin-top: 1.2rem;
+		display: flex;
+		background-color: #301c11;
+		border-bottom: 8px solid #fec325;
+	}
+	.mobileNav {
+		display: block;
+	}
+	.mobileNav.open {
+		display: block;
+	}
 
-  .navLogo {
-    width: 100px;
-  }
-  .weatherStrip {
-    display: none;
-  }
-  .hambugerMenu {
-    display: block;
-    margin-top: 1rem;
-  }
-  .manageSubscription {
-    display: none;
-  }
+	.navLogo {
+		width: 100px;
+	}
+	.weatherStrip {
+		display: none;
+	}
+	.hambugerMenu {
+		display: block;
+		margin-top: 1rem;
+	}
+	.manageSubscription {
+		display: none;
+	}
 }

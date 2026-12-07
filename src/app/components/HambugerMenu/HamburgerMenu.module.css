@@ -1,47 +1,48 @@
 .mobileNav {
-  display: flex;
-  justify-content: space-between;
+	display: flex;
+	justify-content: space-between;
 }
 
 .navList {
-  font-size: 1rem;
+	font-size: 1rem;
 }
 
 .navList li {
-  font-size: 1rem;
-  font-family: var(--arvo-font);
-  margin-bottom: 1rem;
+	font-size: 1rem;
+	font-family: var(--arvo-font);
+	margin-bottom: 1rem;
 }
 
 .navListItem {
-  text-decoration: none;
-  font-size: 1.2rem;
-  font-family: var(--arvo-font);
+	text-decoration: none;
+	font-size: 1.2rem;
+	font-family: var(--arvo-font);
 }
 
 .navLink {
-  font-size: 19px;
+	font-size: 19px;
 }
 
 .navButton {
-  background-color: #301c11;
-  font-family: var(--arvo-font);
-  height: 60px;
-  padding: 0 20px;
-  border: none;
-  color: #fff;
-  font-size: 1rem;
-  cursor: pointer;
+	background-color: #301c11;
+	font-family: var(--arvo-font);
+	height: 60px;
+	padding: 0 20px;
+	border: none;
+	color: #fff;
+	font-size: 1rem;
+	cursor: pointer;
+	width: 225px;
 }
 
 .hamburgerNav {
-  width: 100vw;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0 20px;
+	width: 100vw;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 20px;
 }
 
 .icon {
-  color: #ffe9bd;
+	color: #ffe9bd;
 }
